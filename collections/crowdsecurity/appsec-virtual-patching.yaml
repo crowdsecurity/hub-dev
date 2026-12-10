@@ -187,6 +187,7 @@ appsec-rules:
 - crowdsecurity/vpatch-CVE-2025-52970
 - crowdsecurity/vpatch-CVE-2025-47188
 - crowdsecurity/vpatch-CVE-2021-25281
+- crowdsecurity/vpatch-CVE-2026-34909
 - crowdsecurity/vpatch-CVE-2025-55749
 - crowdsecurity/vpatch-CVE-2024-2862
 - crowdsecurity/vpatch-CVE-2026-1207

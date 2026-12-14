@@ -65,6 +65,7 @@ appsec-rules:
 - crowdsecurity/vpatch-connectwise-auth-bypass
 - crowdsecurity/vpatch-CVE-2024-22024
 - crowdsecurity/vpatch-CVE-2024-27198
+- crowdsecurity/vpatch-CVE-2026-105519
 - crowdsecurity/vpatch-CVE-2024-3273
 - crowdsecurity/vpatch-CVE-2024-4577
 - crowdsecurity/vpatch-CVE-2024-29849

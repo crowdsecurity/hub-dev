@@ -20,6 +20,7 @@ appsec-rules:
 - crowdsecurity/vpatch-CVE-2023-22515
 - crowdsecurity/vpatch-CVE-2024-6671
 - crowdsecurity/vpatch-CVE-2023-33617
+- crowdsecurity/vpatch-CVE-2026-140097
 - crowdsecurity/vpatch-CVE-2023-34362
 - crowdsecurity/vpatch-CVE-2023-3519
 - crowdsecurity/vpatch-CVE-2023-42793

@@ -3223,6 +3223,28 @@
       "CWE-434"
     ]
   },
+  "crowdsecurity/vpatch-CVE-2025-11201": {
+    "name": "crowdsecurity/vpatch-CVE-2025-11201",
+    "description": "Detects MLflow model-version source path traversal with the prompt-tag validation bypass.",
+    "label": "MLflow - RCE",
+    "behaviors": [
+      "http:exploit"
+    ],
+    "mitre_attacks": [
+      "TA0001:T1190"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "http",
+    "created_at": "2026-12-09T13:24:53",
+    "cves": [
+      "CVE-2025-11201"
+    ],
+    "cwes": [
+      "CWE-22"
+    ]
+  },
   "crowdsecurity/vpatch-CVE-2025-11700": {
     "name": "crowdsecurity/vpatch-CVE-2025-11700",
     "description": "Detects XML External Entities (XXE) injection in N-central via ServerMMS SOAP endpoint.",
@@ -4347,6 +4369,28 @@
       "CWE-787"
     ]
   },
+  "crowdsecurity/vpatch-CVE-2026-112947": {
+    "name": "crowdsecurity/vpatch-CVE-2026-112947",
+    "description": "Detects Vite dev server file disclosure requests using the vite-wasm-instance query.",
+    "label": "Vite - LFI",
+    "behaviors": [
+      "http:exploit"
+    ],
+    "mitre_attacks": [
+      "TA0002:T1059"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "http",
+    "created_at": "2026-12-09T13:24:53",
+    "cves": [
+      "CVE-2026-112947"
+    ],
+    "cwes": [
+      "CWE-22"
+    ]
+  },
   "crowdsecurity/vpatch-CVE-2026-114509": {
     "name": "crowdsecurity/vpatch-CVE-2026-114509",
     "description": "Detects Laravel TokenGuard authentication bypass attempts sending api_token as an array.",
@@ -4371,7 +4415,7 @@
   },
   "crowdsecurity/vpatch-CVE-2026-114938": {
     "name": "crowdsecurity/vpatch-CVE-2026-114938",
-    "description": "Detects Java4Shell (OpenJDK AVX-512 Base64 decoder heap overflow): a base64/base64url token of 32+ chars ending in = whose length is not a multiple of 4, in auth/cookie headers and in parameters targeted by public PoCs",
+    "description": "Detects Java4Shell (OpenJDK AVX-512 Base64 decoder heap overflow): a base64/base64url token ending in = whose length is 1 to 3 chars past a multiple of 64, in auth/cookie headers and in parameters targeted by public PoCs",
     "label": "OpenJDK - RCE",
     "behaviors": [
       "http:exploit"
@@ -4436,6 +4480,28 @@
       "CWE-22"
     ]
   },
+  "crowdsecurity/vpatch-CVE-2026-116692": {
+    "name": "crowdsecurity/vpatch-CVE-2026-116692",
+    "description": "Detects MLflow scorer deserialization attempts containing third-party scorer data.",
+    "label": "MLflow - RCE",
+    "behaviors": [
+      "http:exploit"
+    ],
+    "mitre_attacks": [
+      "TA0002:T1059"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "http",
+    "created_at": "2026-12-09T13:24:53",
+    "cves": [
+      "CVE-2026-116692"
+    ],
+    "cwes": [
+      "CWE-94"
+    ]
+  },
   "crowdsecurity/vpatch-CVE-2026-1207": {
     "name": "crowdsecurity/vpatch-CVE-2026-1207",
     "description": "Detects SQL injection via the band parameter in Django RasterField/PostGIS endpoint",
@@ -4479,6 +4545,51 @@
     ],
     "cwes": [
       "CWE-78"
+    ]
+  },
+  "crowdsecurity/vpatch-CVE-2026-132825": {
+    "name": "crowdsecurity/vpatch-CVE-2026-132825",
+    "description": "Detect 21 or more sharp s bytes in the _method override field, the pre-auth Ruby2Shell vector through Rack method override",
+    "label": "Ruby2Shell - RCE",
+    "behaviors": [
+      "http:exploit"
+    ],
+    "mitre_attacks": [
+      "TA0001:T1190"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "http",
+    "created_at": "2026-11-19T15:57:44",
+    "cves": [
+      "CVE-2026-132825"
+    ],
+    "cwes": [
+      "CWE-122",
+      "CWE-193"
+    ]
+  },
+  "crowdsecurity/vpatch-CVE-2026-142748": {
+    "name": "crowdsecurity/vpatch-CVE-2026-142748",
+    "description": "Detects ASP.NET VB.NET code injection (NemesIIS) via quote/line-terminator breakout in the request path.",
+    "label": "ASP.NET (NemesIIS) - Code Injection",
+    "behaviors": [
+      "http:exploit"
+    ],
+    "mitre_attacks": [
+      "TA0001:T1190"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "http",
+    "created_at": "2026-12-10T10:04:47",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "cwes": [
+      "CWE-94"
     ]
   },
   "crowdsecurity/vpatch-CVE-2026-1557": {
@@ -4590,6 +4701,28 @@
     ],
     "cwes": [
       "CWE-89"
+    ]
+  },
+  "crowdsecurity/vpatch-CVE-2026-23734": {
+    "name": "crowdsecurity/vpatch-CVE-2026-23734",
+    "description": "Detects path traversal attempts against XWiki SSX resource endpoints.",
+    "label": "XWiki - Path Traversal",
+    "behaviors": [
+      "http:exploit"
+    ],
+    "mitre_attacks": [
+      "TA0002:T1059"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "http",
+    "created_at": "2026-12-09T13:24:53",
+    "cves": [
+      "CVE-2026-23734"
+    ],
+    "cwes": [
+      "CWE-23"
     ]
   },
   "crowdsecurity/vpatch-CVE-2026-23744": {
@@ -4724,6 +4857,28 @@
       "CWE-78"
     ]
   },
+  "crowdsecurity/vpatch-CVE-2026-39813": {
+    "name": "crowdsecurity/vpatch-CVE-2026-39813",
+    "description": "Detects FortiSandbox JRPC authentication bypass attempts using path traversal in the session value.",
+    "label": "FortiSandbox - Authentication Bypass",
+    "behaviors": [
+      "http:exploit"
+    ],
+    "mitre_attacks": [
+      "TA0001:T1190"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "http",
+    "created_at": "2026-12-09T13:24:53",
+    "cves": [
+      "CVE-2026-39813"
+    ],
+    "cwes": [
+      "CWE-24"
+    ]
+  },
   "crowdsecurity/vpatch-CVE-2026-41940": {
     "name": "crowdsecurity/vpatch-CVE-2026-41940",
     "description": "Detects cPanel & WHM authentication bypass (CVE-2026-41940) by identifying a whostmgrsession cookie with a stripped ob segment (no comma separator)",
@@ -4766,6 +4921,28 @@
     ],
     "cwes": [
       "CWE-502"
+    ]
+  },
+  "crowdsecurity/vpatch-CVE-2026-48356": {
+    "name": "crowdsecurity/vpatch-CVE-2026-48356",
+    "description": "Detects PHP file upload attempts through Adobe Commerce guest-cart custom options.",
+    "label": "Adobe Commerce - Unrestricted File Upload",
+    "behaviors": [
+      "http:exploit"
+    ],
+    "mitre_attacks": [
+      "TA0001:T1190"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "http",
+    "created_at": "2026-12-09T13:24:53",
+    "cves": [
+      "CVE-2026-48356"
+    ],
+    "cwes": [
+      "CWE-434"
     ]
   },
   "crowdsecurity/vpatch-CVE-2026-61511": {
@@ -5724,6 +5901,39 @@
     "service": "hestiacp",
     "created_at": "2025-05-01T10:24:27"
   },
+  "LearningSpot/ispconfig-bf": {
+    "name": "LearningSpot/ispconfig-bf",
+    "description": "Detect ISPConfig Bruteforce",
+    "label": "ISPConfig Bruteforce",
+    "behaviors": [
+      "http:bruteforce"
+    ],
+    "mitre_attacks": [
+      "TA0006:T1110"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "ispconfig",
+    "created_at": "2026-11-25T17:08:19"
+  },
+  "LearningSpot/ispconfig-bf-user-enum": {
+    "name": "LearningSpot/ispconfig-bf-user-enum",
+    "description": "Detect ISPConfig User Enumeration Bruteforce",
+    "label": "ISPConfig User Enumeration",
+    "behaviors": [
+      "http:bruteforce"
+    ],
+    "mitre_attacks": [
+      "TA0043:T1589",
+      "TA0006:T1110"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "ispconfig",
+    "created_at": "2026-11-25T17:08:19"
+  },
   "LearningSpot/litellm-bf": {
     "name": "LearningSpot/litellm-bf",
     "intent": "reconnaissance",
@@ -5821,6 +6031,103 @@
     "cti": true,
     "service": "cowrie",
     "created_at": "2026-10-14T08:53:12"
+  },
+  "TheBlackBush/npmpro-bad-requests": {
+    "name": "TheBlackBush/npmpro-bad-requests",
+    "description": "Detect clients that send many bad requests to NPMpro (400 from nginx itself, or 444 from the default site)",
+    "label": "NPMpro bad requests",
+    "behaviors": [
+      "http:scan"
+    ],
+    "mitre_attacks": [
+      "TA0043:T1595"
+    ],
+    "confidence": 2,
+    "spoofable": 0,
+    "cti": true,
+    "service": "http",
+    "created_at": "2026-12-07T14:46:54"
+  },
+  "TheBlackBush/npmpro-login-bf": {
+    "name": "TheBlackBush/npmpro-login-bf",
+    "description": "Detect bruteforce on the NPMpro web UI login",
+    "label": "NPMpro Login Bruteforce",
+    "behaviors": [
+      "http:bruteforce"
+    ],
+    "mitre_attacks": [
+      "TA0006:T1110"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "npmpro",
+    "created_at": "2026-12-07T14:46:54"
+  },
+  "TheBlackBush/npmpro-stream-tls-probe": {
+    "name": "TheBlackBush/npmpro-stream-tls-probe",
+    "description": "Detect clients whose connections to an NPMpro TLS stream keep failing before the TLS handshake ends (stream log status 500)",
+    "label": "NPMpro TLS stream probe",
+    "behaviors": [
+      "tcp:scan"
+    ],
+    "mitre_attacks": [
+      "TA0043:T1595"
+    ],
+    "confidence": 1,
+    "spoofable": 0,
+    "cti": true,
+    "service": "tcp",
+    "created_at": "2026-12-07T14:46:54"
+  },
+  "TheBlackBush/npmpro-tls-probe": {
+    "name": "TheBlackBush/npmpro-tls-probe",
+    "description": "Detect clients that probe NPMpro at the TLS layer: rejected handshakes, old TLS versions, no shared cipher and data that is not TLS",
+    "label": "NPMpro TLS probe",
+    "behaviors": [
+      "tcp:scan"
+    ],
+    "mitre_attacks": [
+      "TA0043:T1595"
+    ],
+    "confidence": 2,
+    "spoofable": 0,
+    "cti": true,
+    "service": "tcp",
+    "created_at": "2026-12-07T14:46:54"
+  },
+  "Zoey2936/tinyauth-bf": {
+    "name": "Zoey2936/tinyauth-bf",
+    "description": "Detect Tinyauth bruteforce",
+    "label": "Tinyauth Bruteforce",
+    "behaviors": [
+      "http:bruteforce"
+    ],
+    "mitre_attacks": [
+      "TA0006:T1110"
+    ],
+    "confidence": 2,
+    "spoofable": 0,
+    "cti": true,
+    "service": "tinyauth",
+    "created_at": "2026-12-10T09:04:12"
+  },
+  "Zoey2936/tinyauth-bf_user-enum": {
+    "name": "Zoey2936/tinyauth-bf_user-enum",
+    "description": "Detect Tinyauth user enumeration",
+    "label": "Tinyauth User Enumeration",
+    "behaviors": [
+      "http:bruteforce"
+    ],
+    "mitre_attacks": [
+      "TA0043:T1589",
+      "TA0006:T1110"
+    ],
+    "confidence": 2,
+    "spoofable": 0,
+    "cti": true,
+    "service": "tinyauth",
+    "created_at": "2026-12-10T09:04:12"
   },
   "a1ad/meshcentral-bf": {
     "name": "a1ad/meshcentral-bf",
@@ -6067,6 +6374,22 @@
     "cti": true,
     "service": "webmin",
     "created_at": "2023-08-09T19:16:51"
+  },
+  "andrebrait/plex-unauthorized-probing": {
+    "name": "andrebrait/plex-unauthorized-probing",
+    "description": "Detect unauthenticated requests to many distinct Plex Media Server endpoints",
+    "label": "Plex Unauthorized Probing",
+    "behaviors": [
+      "http:scan"
+    ],
+    "mitre_attacks": [
+      "TA0043:T1595"
+    ],
+    "confidence": 2,
+    "spoofable": 0,
+    "cti": true,
+    "service": "plex",
+    "created_at": "2026-11-25T08:14:46"
   },
   "barnoux/crs-anomaly-score": {
     "name": "barnoux/crs-anomaly-score",
@@ -9647,6 +9970,54 @@
     "cti": true,
     "service": "http",
     "created_at": "2021-02-02T13:15:35"
+  },
+  "martyduniaud98/owncloud-bf": {
+    "name": "martyduniaud98/owncloud-bf",
+    "description": "Detect Owncloud bruteforce",
+    "label": "OwnCloud Bruteforce",
+    "behaviors": [
+      "http:bruteforce"
+    ],
+    "mitre_attacks": [
+      "TA0006:T1110"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "owncloud",
+    "created_at": "2026-11-26T11:04:41"
+  },
+  "martyduniaud98/owncloud-bf_domain_error": {
+    "name": "martyduniaud98/owncloud-bf_domain_error",
+    "description": "Detect Owncloud domain error",
+    "label": "OwnCloud Untrusted Domain",
+    "behaviors": [
+      "http:scan"
+    ],
+    "mitre_attacks": [
+      "TA0043:T1595"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "owncloud",
+    "created_at": "2026-11-26T11:04:41"
+  },
+  "martyduniaud98/owncloud-bf_user_enum": {
+    "name": "martyduniaud98/owncloud-bf_user_enum",
+    "description": "Detect Owncloud user enum bruteforce",
+    "label": "OwnCloud Bruteforce",
+    "behaviors": [
+      "http:bruteforce"
+    ],
+    "mitre_attacks": [
+      "TA0006:T1110"
+    ],
+    "confidence": 3,
+    "spoofable": 0,
+    "cti": true,
+    "service": "owncloud",
+    "created_at": "2026-11-26T11:04:41"
   },
   "melite/dovecot-slow-bf": {
     "name": "melite/dovecot-slow-bf",
@@ -16684,6 +17055,22 @@
     "cti": true,
     "service": "uptime-kuma",
     "created_at": "2022-07-04T13:09:30"
+  },
+  "tntdruid/radicale-bf": {
+    "name": "tntdruid/radicale-bf",
+    "description": "Detect Radicale (CalDAV/CardDAV) bruteforce",
+    "label": "Radicale Bruteforce",
+    "behaviors": [
+      "http:bruteforce"
+    ],
+    "mitre_attacks": [
+      "TA0006:T1110"
+    ],
+    "confidence": 2,
+    "spoofable": 0,
+    "cti": true,
+    "service": "radicale",
+    "created_at": "2026-12-07T14:36:55"
   },
   "vspaziani/fireflyiii-logs-bf": {
     "name": "vspaziani/fireflyiii-logs-bf",

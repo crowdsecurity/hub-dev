@@ -6,6 +6,9 @@ inband:
     - filter: MatchKnownBot(req.RemoteAddr, req.UserAgent(), req.URL.Path, "legit_bots/meta.json")
       apply:
         - ExemptFromChallenge("meta")
+    - filter: MatchKnownBot(req.RemoteAddr, req.UserAgent(), req.URL.Path, "legit_bots/meta-asn.json")
+      apply:
+        - ExemptFromChallenge("meta")
     - filter: MatchKnownBot(req.RemoteAddr, req.UserAgent(), req.URL.Path, "legit_bots/discord.json")
       apply:
         - ExemptFromChallenge("discord")
@@ -24,11 +27,17 @@ inband:
     - filter: MatchKnownBot(req.RemoteAddr, req.UserAgent(), req.URL.Path, "legit_bots/flipboard.json")
       apply:
         - ExemptFromChallenge("flipboard")
+    - filter: MatchKnownBot(req.RemoteAddr, req.UserAgent(), req.URL.Path, "legit_bots/iframely.json")
+      apply:
+        - ExemptFromChallenge("iframely")
 
 # Declares the datafiles so crowdsec downloads them.
 data:
   - source_url: https://hub-data.crowdsec.net/whitelists/benign_bots/legit_bots/meta.json
     dest_file: legit_bots/meta.json
+    type: bots
+  - source_url: https://hub-data.crowdsec.net/whitelists/benign_bots/legit_bots/meta-asn.json
+    dest_file: legit_bots/meta-asn.json
     type: bots
   - source_url: https://hub-data.crowdsec.net/whitelists/benign_bots/legit_bots/discord.json
     dest_file: legit_bots/discord.json
@@ -47,4 +56,7 @@ data:
     type: bots
   - source_url: https://hub-data.crowdsec.net/whitelists/benign_bots/legit_bots/flipboard.json
     dest_file: legit_bots/flipboard.json
+    type: bots
+  - source_url: https://hub-data.crowdsec.net/whitelists/benign_bots/legit_bots/iframely.json
+    dest_file: legit_bots/iframely.json
     type: bots
